@@ -1,18 +1,18 @@
 cask "flclash" do
-  version "0.9.5"
+  version "0.9.6"
 
   on_macos do
     arch arm: "arm64", intel: "amd64"
 
-    sha256 arm:   "0a350209c2a1ef8d181a3d0dd563ae8f86aece161f5a4e8554683caf5020bd82",
-           intel: "69d68de2c4da721e554d03f9529521afb4b75334d87306be8906416e6af6fab8"
+    sha256 arm:   "ca57f25f2f24f5c5a1891951204a7ab1b41c4676b831ddeda8e8d27f0aa1a899",
+           intel: "f7bd5b07b863c750656603ec85830f3a8d0389a779de2c5bdbaf4152b3cce408"
 
-    url "https://github.com/chen08209/FlClash/releases/download/v#{version}/FlClash-#{version}-macos-#{arch}.dmg"
+    url "https://github.com/concord-net/FlClash/releases/download/v#{version}/FlClash-#{version}-macos-#{arch}.dmg"
   end
 
   name "FlClash"
-  desc "Multi-platform proxy client based on ClashMeta"
-  homepage "https://github.com/chen08209/FlClash"
+  desc "Multi-platform proxy client based on the Concord core"
+  homepage "https://github.com/concord-net/FlClash"
 
   livecheck do
     url :url
